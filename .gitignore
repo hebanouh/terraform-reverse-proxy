@@ -1,0 +1,22 @@
+# Terraform working directory
+.terraform/
+
+# State files (may contain sensitive data)
+*.tfstate
+*.tfstate.*
+terraform.tfstate.d/
+
+# Saved plans and logs
+*.tfplan
+tfplan
+crash.log
+crash.*.log
+
+# Local overrides and secrets
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+*.secret.tfvars
+.env
+*.pem
